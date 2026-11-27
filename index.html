@@ -1,109 +1,136 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Eu curto astronomia</title>
-  <style>
-    body {
-      background: linear-gradient(#1b1b3a, #4b2a6b);
-      font-family: "Trebuchet MS", Verdana, sans-serif;
-      padding: 24px 16px;
-      margin: 0;
-      min-height: 100vh;
-      box-sizing: border-box;
-    }
-    main {
-      background: #fff8e7;
-      color: #2b2250;
-      padding: 32px 24px;
-      border-radius: 24px;
-      max-width: 640px;
-      margin: 24px auto;
-      line-height: 1.5;
-    }
-    .emoji {
-      font-size: 80px;
-      text-align: center;
-      margin: 0;
-    }
-    h1 {
-      color: #ff7a59;
-      font-size: 40px;
-      text-align: center;
-      margin: 8px 0 16px;
-      line-height: 1.2;
-    }
-    p {
-      font-size: 20px;
-    }
-    .subtitulo {
-      color: #6b3fa0;
-      font-size: 24px;
-      font-weight: bold;
-      margin: 32px 0 12px;
-    }
-    ul {
-      list-style: none;
-      padding: 0;
-    }
-    li {
-      background: #ffe3c2;
-
-      font-size: 20px;
-      padding: 12px 16px;
-      border-radius: 12px;
-      margin-bottom: 10px;
-    }
-    .rodape {
-      font-size: 16px;
-      text-align: center;
-      opacity: 0.7;
-      margin-top: 32px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meu Universo</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 30px 18px;
+  background: #070b18;
+  color: #eaf2ff;
+  font-family: Arial, sans-serif;
+}
+main {
+  max-width: 850px;
+  margin: auto;
+}
+header {
+  text-align: center;
+  padding: 55px 20px;
+  background: linear-gradient(135deg,#101b38,#17244b);
+  border: 1px solid #273e70;
+  border-radius: 22px;
+}
+header span {
+  color: #00e5ff;
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+h1 {
+  font-size: clamp(38px,8vw,65px);
+  margin: 18px 0;
+  color: #fff;
+}
+h1 b {
+  color: #00e5ff;
+}
+header p, section p {
+  color: #a9b9d5;
+  line-height: 1.7;
+}
+section {
+  margin-top: 25px;
+  padding: 26px;
+  background: #10182b;
+  border: 1px solid #202f4d;
+  border-radius: 18px;
+}
+h2 {
+  color: #00e5ff;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
+  gap: 14px;
+}
+.card {
+  padding: 20px;
+  background: #151f36;
+  border: 1px solid #293d61;
+  border-radius: 15px;
+  transition: .2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #00e5ff;
+}
+.card .emoji {
+  font-size: 35px;
+}
+.card h3 {
+  color: white;
+}
+footer {
+  text-align: center;
+  color: #667b9e;
+  padding: 35px 0;
+}
+</style>
 </head>
-
 <body>
-    <p class="emoji">🔭</p>
-    <h1>Eu curto astronomia</h1>
-    <p>
-      Eu adoro olhar o céu à noite. Gosto de descobrir
-      o nome das estrelas e de imaginar como seria viajar até outro planeta.
-    </p>
-    <p class="subtitulo">3 coisas que eu curto</p>
-    <ul>
-      <li>🪐 Ver os anéis de Saturno no telescópio</li>
-      <li>🌑 Acompanhar as fases da Lua</li>
-      <li>🚀 Assistir a lançamentos de foguetes ao vivo</li>
-    </ul>
-    <p class="subtitulo">Quero aprender</p>
-    <p>
-      Um dia quero criar um aplicativo que mostra quais planetas
-      dá para ver no céu em cada noite.
-    </p>
-    <p class="rodape">Feito com HTML e CSS por Astro ✨</p>
+<main>
+<header>
+  <span>WELCOME TO MY WORLD</span>
+  <h1>MEU <b>UNIVERSO.</b></h1>
+  <p>🚀 Tecnologia, astronomia, criatividade e curiosidade.</p>
+</header>
 
-  </main>
-  <script>
-    let versaoGuardada = null;
-    async function conferir() {
-      try {
-        const resposta = await fetch(location.pathname + '?robo=' + Date.now(), { cache: 'no-store' });
-        const versaoNova = await resposta.text();
+<section>
+  <h2>👨‍💻 Sobre mim</h2>
+  <p>
+    Eu adoro tecnologia, astronomia e tudo que envolve
+    o universo digital. Gosto de descobrir coisas novas,
+    explorar equipamentos e aprender cada vez mais.
+  </p>
+</section>
 
-        if (versaoGuardada === null) {
-          versaoGuardada = versaoNova;
-        } else if (versaoNova !== versaoGuardada) {
-          location.reload();
-        }
-      } catch (erro) {
-      }
-    }
-    if (location.protocol.startsWith('http')) {
-      conferir();
-      setInterval(conferir, 10000);
-    }
-  </script>
+<section>
+  <h2>⚡ Minhas paixões</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="emoji">💻</div>
+      <h3>Tecnologia</h3>
+      <p>Gosto de conhecer componentes, especificações de celulares e computadores.</p>
+    </div>
+    <div class="card">
+      <div class="emoji">🎬</div>
+      <h3>Edição de vídeos</h3>
+      <p>Curto editar vídeos e acompanhar criadores como Canal Peep e xSouzay.</p>
+    </div>
+    <div class="card">
+      <div class="emoji">🚀</div>
+      <h3>Espaço</h3>
+      <p>Adoro acompanhar lançamentos de foguetes e explorar o universo.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>🎯 Meus objetivos</h2>
+  <p>
+    Quero me especializar nas áreas que gosto,
+    aprender novas tecnologias e transformar minhas
+    curiosidades em conhecimento.
+  </p>
+</section>
+
+<footer>© 2026 • Feito por mim kkkkk</footer>
+</main>
 </body>
 </html>
