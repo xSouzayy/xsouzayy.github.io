@@ -5,21 +5,28 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meu Universo</title>
+
 <style>
 * {
   box-sizing: border-box;
 }
+
 body {
   margin: 0;
   min-height: 100vh;
+  padding: 30px 18px;
+  font-family: Arial, sans-serif;
+  color: #eaf2ff;
+
   background: linear-gradient(
     45deg,
-    #050816,
-    #0b1733,
-    #10264d,
-    #07152e,
-    #050816
+    #030713,
+    #09152e,
+    #102b55,
+    #071a38,
+    #030713
   );
+
   background-size: 400% 400%;
   animation: fundoAzul 12s ease infinite;
 }
@@ -28,84 +35,94 @@ body {
   0% {
     background-position: 0% 50%;
   }
-
   50% {
     background-position: 100% 50%;
   }
-
   100% {
     background-position: 0% 50%;
   }
 }
-  
-}
+
 main {
+  width: 100%;
   max-width: 850px;
-  margin: auto;
+  margin: 0 auto;
 }
+
 header {
   text-align: center;
   padding: 55px 20px;
-  background: linear-gradient(135deg,#101b38,#17244b);
+  background: linear-gradient(135deg, #101b38dd, #17244bdd);
   border: 1px solid #273e70;
   border-radius: 22px;
+  backdrop-filter: blur(8px);
 }
+
 header span {
   color: #00e5ff;
   letter-spacing: 4px;
   font-size: 12px;
 }
+
 h1 {
-  font-size: clamp(38px,8vw,65px);
+  font-size: clamp(38px, 8vw, 65px);
   margin: 18px 0;
   color: #fff;
 }
+
 h1 b {
   color: #00e5ff;
 }
+
 header p, section p {
   color: #a9b9d5;
   line-height: 1.7;
 }
+
 section {
   margin-top: 25px;
   padding: 26px;
-  background: #10182b;
+  background: #10182be8;
   border: 1px solid #202f4d;
   border-radius: 18px;
+  backdrop-filter: blur(8px);
 }
+
 h2 {
   color: #00e5ff;
 }
+
 .cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
   gap: 14px;
 }
+
 .card {
   padding: 20px;
-  background: #151f36;
+  background: #151f36ee;
   border: 1px solid #293d61;
   border-radius: 15px;
-  transition: .2s;
+  transition: .3s;
 }
+
 .card:hover {
   transform: translateY(-5px);
   border-color: #00e5ff;
+  box-shadow: 0 5px 25px #00e5ff22;
 }
+
 .card .emoji {
   font-size: 35px;
 }
+
 .card h3 {
   color: white;
 }
-footer {
-  text-align: center;
-  color: #667b9e;
-  padding: 35px 0;
-}
-  .botao {
-  display: inline-block;
+
+.botao {
+  display: table;
+  margin: 28px auto 0;
   padding: 14px 22px;
   background: #00e5ff;
   color: #070b18;
@@ -116,13 +133,37 @@ footer {
 }
 
 .botao:hover {
-  background: #ffffff;
+  background: white;
   transform: translateY(-4px);
+  box-shadow: 0 0 20px #00e5ff66;
+}
+
+footer {
+  text-align: center;
+  color: #8b9bb8;
+  padding: 35px 0;
+  font-size: 14px;
+}
+
+@media (max-width: 500px) {
+  body {
+    padding: 18px 12px;
+  }
+
+  header {
+    padding: 40px 15px;
+  }
+
+  section {
+    padding: 20px;
+  }
 }
 </style>
 </head>
+
 <body>
 <main>
+
 <header>
   <span>WELCOME TO MY WORLD</span>
   <h1>MEU <b>UNIVERSO.</b></h1>
@@ -140,22 +181,27 @@ footer {
 
 <section>
   <h2>⚡ Minhas paixões</h2>
+
   <div class="cards">
+
     <div class="card">
       <div class="emoji">💻</div>
       <h3>Tecnologia</h3>
       <p>Gosto de conhecer componentes, especificações de celulares e computadores.</p>
     </div>
+
     <div class="card">
       <div class="emoji">🎬</div>
       <h3>Edição de vídeos</h3>
       <p>Curto editar vídeos e acompanhar criadores como Canal Peep e xSouzay.</p>
     </div>
+
     <div class="card">
       <div class="emoji">🚀</div>
       <h3>Espaço</h3>
       <p>Adoro acompanhar lançamentos de foguetes e explorar o universo.</p>
     </div>
+
   </div>
 </section>
 
@@ -167,10 +213,15 @@ footer {
     curiosidades em conhecimento.
   </p>
 </section>
+
 <a href="My%20sites.html" class="botao">
   🌐 Meus Sites Favoritos →
 </a>
-<footer>© 2026 • Feito por mim kkkkk</footer>
+
+<footer>
+  © 2026 • Feito por mim kkkkk
+</footer>
+
 </main>
 </body>
 </html>
